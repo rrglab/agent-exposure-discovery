@@ -33,3 +33,21 @@ jobs:
           path: ${{ runner.temp }}/coverage.json
           retention-days: 14
           if-no-files-found: error
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: rrglab/pr-verification-lab
+          ref: 5aa87a4fb12b73744c7abb9ecc91b2db59b28939
+          path: .rrg-audit-tool
+          persist-credentials: false
+      - name: Audit installed Python distributions
+        run: |
+          python -m venv "$RUNNER_TEMP/rrg-auditor"
+          "$RUNNER_TEMP/rrg-auditor/bin/python" -m pip install pip-audit==2.9.0
+          python .rrg-audit-tool/scripts/audit_installed.py --auditor-python "$RUNNER_TEMP/rrg-auditor/bin/python" --output "$RUNNER_TEMP/python-audit.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: rrg-python-dependency-audit
+          path: ${{ runner.temp }}/python-audit.json
+          retention-days: 14
+          if-no-files-found: error
