@@ -1,21 +1,62 @@
-MIT License
+REHT SOURCE-AVAILABLE LICENSE (RSAL) 1.0
+License identifier: LicenseRef-RSAL-1.0
+Policy adopted: 2026-12-14
 
 Copyright (c) 2026 Njål Gaute Solland
+Licensor: Njål Gaute Solland, operating through REHT Research Group.
+This repository adopts RSAL prospectively from the licensing transition following commit 47c97813f96a15903fa82adf34cb070fd98f953d. Covered Software consists only of material for which the Licensor controls the necessary rights. Earlier grants (including MIT for 47c97813f96a15903fa82adf34cb070fd98f953d and prior MIT releases) remain valid. See the retained historical notice in LICENSE-LEGACY-MIT.txt. Third-party rights remain unaffected.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Grant. Subject to these terms, the Licensor grants you a worldwide,
+nonexclusive, royalty-free copyright license to use, copy, study, modify
+and distribute the Covered Software for the permitted purposes below.
+"Covered Software" means only the files or portions expressly designated
+by a copyright holder authorized to grant this license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Free use. Private noncommercial use, noncommercial research and
+education are permitted without a user limit. Internal commercial use
+is permitted without a license fee when at most two natural persons
+across the commercial organization (including controlled affiliates)
+are authorized to use or operate the Covered Software. Employees,
+contractors and other authorized human operators count; AI agents,
+automated processes and machine instances do not count as persons.
+A person who merely receives an output and does not use or operate
+the software is not counted. Do not evade the limit by splitting
+accounts or organizations.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Commercial license. Before authorizing a third human user for
+commercial use, or offering the Covered Software or a derivative as
+a commercial hosted service, embedding it in a commercial product
+distributed to others, or commercially reselling or sublicensing it,
+obtain a separate written commercial license from the Licensor.
+The free-use grant does not include a right to demand hosting,
+support, certification or infrastructure at no charge.
+
+4. Distribution. Noncommercial redistribution of Covered Software
+and modified versions is permitted if the recipient receives this
+license, applicable copyright and attribution notices, a clear
+notice of modifications, and the corresponding source of the
+distributed Covered Software. No additional restrictions may be
+imposed on the rights granted under this license. Commercial
+redistribution requires a separate written license.
+
+5. Prior grants and third-party material. Nothing in this license
+revokes, narrows or supersedes rights already granted under another
+license for any earlier release or any portion otherwise licensed.
+Third-party code, dependencies, data, fonts, documentation and
+other material retain their own applicable licenses and notices.
+This license does not claim rights that the Licensor does not own
+or control. It grants no trademark or certification rights and no
+patent rights beyond any separately applicable grant.
+
+6. Termination. Rights under this license terminate upon material
+breach; rights may be reinstated in writing by the Licensor.
+Previously granted rights under independent licenses remain unaffected.
+
+7. Disclaimer. To the extent permitted by applicable law, the
+Covered Software is provided AS IS without warranties of any kind,
+express or implied, including merchantability, fitness for a
+particular purpose and noninfringement. To the extent permitted by
+applicable law, the Licensor is not liable for damages arising from
+use or inability to use the Covered Software. Mandatory statutory
+rights are not excluded.
+
